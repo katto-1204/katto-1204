@@ -46,7 +46,7 @@ jobs:
         uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd
         with:
           options: user=${{ github.repository_owner }}&theme=hacker-inverted&border_radius=50&mode=weekly
-          path: github-streak.svg
+          path: .metrics-streak.svg
           token: ${{ secrets.METRICS_TOKEN }}
 
       - name: Verify and publish profile cards
@@ -60,6 +60,7 @@ jobs:
           test "$commit_count" -gt 0
           git pull --rebase origin main
           cp /metrics_renders/github-metrics.svg /metrics_renders/github-metrics-right-1.svg .
+          mv .metrics-streak.svg github-streak.svg
           python3 .github/scripts/render-languages.py
           python3 - "$commit_count" <<'PY'
           import re
