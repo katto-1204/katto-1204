@@ -33,14 +33,10 @@ jobs:
           output_action: none
           token: ${{ secrets.METRICS_TOKEN }}
           base: ""
-          base_skip: ""
           plugin_lines: yes
-          plugin_languages: yes
-          # "recently-used", plugin_activity, plugin_habits, and plugin_achievements
+          # plugin_activity, plugin_habits, and plugin_achievements
           # are broken in lowlighter/metrics@latest due to GitHub removing
           # PushEvent.payload.commits and sunsetting Classic Projects in GraphQL.
-          plugin_languages_sections: most-used
-          plugin_languages_details: percentage
           plugin_topics: yes
           plugin_topics_mode: icons
           plugin_repositories: yes
@@ -64,6 +60,7 @@ jobs:
           test "$commit_count" -gt 0
           git pull --rebase origin main
           cp /metrics_renders/github-metrics.svg /metrics_renders/github-metrics-right-1.svg .
+          python3 .github/scripts/render-languages.py
           python3 - "$commit_count" <<'PY'
           import re
           import sys
@@ -107,7 +104,7 @@ jobs:
           rm -f skyline.txt
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md github-metrics.svg github-metrics-right-1.svg github-streak.svg
+          git add README.md github-metrics.svg github-metrics-right-1.svg github-streak.svg github-languages.svg
           if ! git diff --cached --quiet; then
             git commit -m "Refresh profile statistics and skyline [skip ci]"
             git push

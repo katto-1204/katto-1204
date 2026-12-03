@@ -10,7 +10,8 @@
 <td valign="top" width="50%">
 
 <div align="center">
-  <img src="github-metrics-right-1.svg" alt="Languages and Topics" />
+  <img src="github-languages.svg" alt="Most used languages by code size" />
+  <img src="github-metrics-right-1.svg" alt="Featured repositories and starred topics" />
   <!-- skyline start -->
 <pre>
  ╻ ╻╻╻╻╻╻ ╻ ╻ ╻  ┃╻╻╻╻ ╻╻ ╻╻╻╻╻┃╻ ╻╻╻╻╻╻┃╻╻┃┃┃┃┃.... 

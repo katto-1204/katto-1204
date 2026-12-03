@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="181" viewBox="0 0 480 181" role="img" aria-labelledby="title">
+<title id="title">Most used languages across owned repositories</title>
+<style>text{font:12px system-ui,sans-serif;fill:#24292f}.heading{font-size:16px;font-weight:600}@media(prefers-color-scheme:dark){text{fill:#f0f6fc}}</style>
+<text class="heading" x="16" y="26">Most used languages</text>
+<rect x="16.00" y="40" width="343.37" height="9" fill="#f1e05a"/>
+<rect x="359.37" y="40" width="56.02" height="9" fill="#3178c6"/>
+<rect x="415.39" y="40" width="38.81" height="9" fill="#e34c26"/>
+<rect x="454.20" y="40" width="5.02" height="9" fill="#663399"/>
+<rect x="459.22" y="40" width="2.03" height="9" fill="#DE3941"/>
+<rect x="461.25" y="40" width="1.21" height="9" fill="#3572A5"/>
+<rect x="462.47" y="40" width="0.54" height="9" fill="#7355dd"/>
+<rect x="463.00" y="40" width="0.21" height="9" fill="#b07219"/>
+<rect x="463.22" y="40" width="0.78" height="9" fill="#8b949e"/>
+<circle cx="20" cy="70" r="4" fill="#f1e05a"/>
+<text x="30" y="74">JavaScript 76.6%</text>
+<circle cx="244" cy="70" r="4" fill="#3178c6"/>
+<text x="254" y="74">TypeScript 12.5%</text>
+<circle cx="20" cy="93" r="4" fill="#e34c26"/>
+<text x="30" y="97">HTML 8.7%</text>
+<circle cx="244" cy="93" r="4" fill="#663399"/>
+<text x="254" y="97">CSS 1.1%</text>
+<circle cx="20" cy="116" r="4" fill="#DE3941"/>
+<text x="30" y="120">RouterOS Script 0.5%</text>
+<circle cx="244" cy="116" r="4" fill="#3572A5"/>
+<text x="254" y="120">Python 0.3%</text>
+<circle cx="20" cy="139" r="4" fill="#7355dd"/>
+<text x="30" y="143">C# 0.1%</text>
+<circle cx="244" cy="139" r="4" fill="#b07219"/>
+<text x="254" y="143">Java &lt;0.1%</text>
+<circle cx="20" cy="162" r="4" fill="#8b949e"/>
+<text x="30" y="166">Other 0.2%</text>
+</svg>
