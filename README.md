@@ -25,10 +25,10 @@
 </div>
 
 <div align="center">
-  <a href="https://git.io/streak-stats">
+  <a href="https://github.com/katto-1204?tab=overview">
     <img
-      src="https://streak-stats.demolab.com?user=katto-1204&theme=hacker-inverted&border_radius=50&mode=weekly"
-      alt="GitHub Streak"
+      src="github-streak.svg"
+      alt="GitHub contributions and weekly streak"
       width="100%"
     />
   </a>

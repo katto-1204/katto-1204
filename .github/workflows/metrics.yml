@@ -4,6 +4,9 @@ on:
   schedule: [{cron: "0 0 * * *"}]
   workflow_dispatch:
   push: {branches: ["main"]}
+concurrency:
+  group: profile-metrics
+  cancel-in-progress: false
 jobs:
   github-metrics:
     runs-on: ubuntu-latest
@@ -15,6 +18,7 @@ jobs:
       - uses: lowlighter/metrics@latest
         with:
           filename: github-metrics.svg
+          output_action: none
           token: ${{ secrets.METRICS_TOKEN }}
           base: header, activity, community, repositories, metadata
           # You can customize these plugins based on the screenshot
@@ -26,24 +30,58 @@ jobs:
       - uses: lowlighter/metrics@latest
         with:
           filename: github-metrics-right-1.svg
+          output_action: none
           token: ${{ secrets.METRICS_TOKEN }}
           base: ""
+          base_skip: ""
           plugin_lines: yes
           plugin_languages: yes
           # "recently-used", plugin_activity, plugin_habits, and plugin_achievements
           # are broken in lowlighter/metrics@latest due to GitHub removing
           # PushEvent.payload.commits and sunsetting Classic Projects in GraphQL.
           plugin_languages_sections: most-used
+          plugin_languages_details: percentage
           plugin_topics: yes
           plugin_topics_mode: icons
           plugin_repositories: yes
           plugin_repositories_featured: katto-1204/katto-1204
 
-      - name: Generate ASCII Skyline
+      - name: Generate weekly streak card
+        uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd
+        with:
+          options: user=${{ github.repository_owner }}&theme=hacker-inverted&border_radius=50&mode=weekly
+          path: github-streak.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+
+      - name: Verify and publish profile cards
         env:
           GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
         run: |
+          # Count search-indexed commits separately from calendar contributions.
+          commit_count=$(gh api -X GET search/commits -f "q=author:$PROFILE_LOGIN" -F per_page=1 \
+            --jq 'if .incomplete_results then error("GitHub commit search was incomplete") else .total_count end')
+          test "$commit_count" -gt 0
           git pull --rebase origin main
+          cp /metrics_renders/github-metrics.svg /metrics_renders/github-metrics-right-1.svg .
+          python3 - "$commit_count" <<'PY'
+          import re
+          import sys
+          from pathlib import Path
+
+          card = Path("github-metrics.svg")
+          count = int(sys.argv[1])
+          svg, replacements = re.subn(
+              r"(?<=>)(\s*)[\d,]+ Commits(?=\s*<)",
+              lambda match: f"{match[1]}{count:,} Commits",
+              card.read_text(encoding="utf-8"),
+          )
+          if replacements != 1:
+              raise SystemExit("Expected exactly one commit total in the Activity card")
+          card.write_text(svg, encoding="utf-8")
+          PY
+          grep -q 'Total Contributions' github-streak.svg
+
           gh extension list | grep -q 'github/gh-skyline' || gh extension install github/gh-skyline
           gh skyline --user katto-1204 --art-only > skyline.txt
           python3 - <<'EOF'
@@ -69,9 +107,9 @@ jobs:
           rm -f skyline.txt
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md github-metrics.svg github-metrics-right-1.svg github-streak.svg
           if ! git diff --cached --quiet; then
-            git commit -m "Update GitHub Skyline ASCII Art [skip ci]"
+            git commit -m "Refresh profile statistics and skyline [skip ci]"
             git push
           else
             echo "No changes to commit"
