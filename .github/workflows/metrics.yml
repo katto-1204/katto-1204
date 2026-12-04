@@ -92,7 +92,7 @@ jobs:
           else
             echo "::warning::GitHub Search was unavailable. Keeping the last verified Activity card."
           fi
-          python3 .github/scripts/limit-streak-display.py
+          python3 .github/scripts/sync-streak-commit-count.py
 
           gh extension list | grep -q 'github/gh-skyline' || gh extension install github/gh-skyline
           gh skyline --user katto-1204 --art-only > skyline.txt

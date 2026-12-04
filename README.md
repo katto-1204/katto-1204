@@ -29,7 +29,7 @@
   <a href="https://github.com/katto-1204?tab=overview">
     <img
       src="github-streak.svg"
-      alt="GitHub contributions and weekly streak"
+      alt="Year-to-date GitHub commits and weekly streak"
       width="100%"
     />
   </a>
