@@ -1,41 +1,40 @@
-# Catherine Arnado (@katto-1204)
+# @katto-1204
 
-I build full-stack web apps for events and small businesses, along with interactive side projects.
+<table>
+<tr>
+<td valign="top" width="50%">
 
-[Portfolio](https://kattojsx.vercel.app) ? [GitHub repositories](https://github.com/katto-1204?tab=repositories)
+<img src="github-metrics.svg" alt="Metrics" />
 
-## Selected work
+</td>
+<td valign="top" width="50%">
 
-- [CrossCert](https://github.com/katto-1204/CROSSCERT-A-Web-Based-Event-Management-and-Certificate-Automation-Platform) ? Event registration, attendance tracking, and verified certificates.
-- [Gee Graphics Order Manager](https://github.com/katto-1204/gee-graphics-order-manager) ? Order management for a custom jersey printing business.
-- [kattojsx](https://github.com/katto-1204/kattojsx) ? My portfolio and interactive web experiments.
-
-## GitHub activity
-
-<p align="center">
-  <img src="github-metrics.svg" width="440" alt="Year-to-date commits and GitHub activity" />
-</p>
-
-<details>
-<summary>Languages, contribution streaks, and skyline</summary>
-
-<p align="center">
-  <img src="github-languages.svg" width="440" alt="Most used languages by repository code size" />
-</p>
-<p align="center">
-  <img src="github-streak.svg" width="360" alt="Contribution milestone and weekly streak" />
-</p>
-
-<!-- skyline start -->
+<div align="center">
+  <img src="github-languages.svg" alt="Most used languages by code size" />
+  <img src="github-metrics-right-1.svg" alt="Featured repositories and starred topics" />
+  <!-- skyline start -->
 <pre>
- ╻ ╻╻╻╻╻╻ ╻ ╻ ╻  ┃╻╻┃╻ ╻╻ ╻╻╻╻╻┃╻ ╻╻╻╻╻╻┃┃╻┃╽╽╽╽.... 
- ░╻░░▒▒░░╻░╻░╻░╻┃▒░░░░╻░░╻░▒░░░░░╻░░░░▒░▒▒▒▓░▒▒▓╻... 
- ░░░░░░░░░░░░░░░░▒░▒░░░░░░░░░░▒░░░░░░░▒▒░░░░▒▓▓▒▓....
- ░░░░░░░░░░░░░░▒░▒░░▒░░░░░░░░░▒▒░░░░░░▒░▒░░▒░▒▓▓▒....
-╻░░░░░░░░░▒░░░░░░▒░░▒░░░░░░░░░▓▒░▒░░░░░░▒░░▓▓░▒▓▒....
-░░░░░▒░▒░░░░░░░░░▒░░░░░░░░░░░░░▓░░░░░░░▒▒░▒▒▓▓▓▓▓....
-░░░░░░░░▒▒░░░░░░░▒▒░░▒░░░░░░░░▓▓░░░░░░▒░░░░▒▓▒▓▓▓....
+ ╻ ╻╻╻╻╻╻ ╻ ╻ ╻  ┃╻╻╻╻ ╻╻ ╻╻╻╻╻┃╻ ╻╻╻╻╻╻┃╻╻┃╽┃╽┃.... 
+ ░╻░░▒▒░░╻░╻░╻░╻╻▒░░░░╻░░╻░▒░░░░░╻░░░░░░▒░▒▒░▒▒▓╻... 
+ ░░░░░░░░░░░░░░░░▒░▒░░░░░░░░░░▒░░░░░░░░░░░░░▒▒▒▒▓....
+ ░░░░░░░░░░░░░░▒░▒░░▒░░░░░░░░░▒▒░░░░░░░░▒░░░░▒▓▓▒....
+╻░░░░░░░░░░░░░░░░▒░░▒░░░░░░░░░▓▒░▒░░░░░░▒░░▒▒░▒▒▒....
+░░░░░░░▒░░░░░░░░░▒░░░░░░░░░░░░░▓░░░░░░░░░░▒▒▒▓▓▒▓....
+░░░░░░░░▒▒░░░░░░░▒▒░░░░░░░░░░░▓▓░░░░░░░░░░░▒▒▒▓▓▓....
 </pre>
 <!-- skyline end -->
+</div>
 
-</details>
+<div align="center">
+  <a href="https://github.com/katto-1204?tab=overview">
+    <img
+      src="github-streak.svg"
+      alt="GitHub contributions and weekly streak"
+      width="100%"
+    />
+  </a>
+</div>
+
+</td>
+</tr>
+</table>
