@@ -81,7 +81,7 @@ jobs:
               raise SystemExit("Expected exactly one commit total in the Activity card")
           card.write_text(svg, encoding="utf-8")
           PY
-          grep -q 'Total Contributions' github-streak.svg
+          python3 .github/scripts/limit-streak-display.py
 
           gh extension list | grep -q 'github/gh-skyline' || gh extension install github/gh-skyline
           gh skyline --user katto-1204 --art-only > skyline.txt
