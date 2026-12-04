@@ -57,14 +57,23 @@ jobs:
           # Count this year's indexed commits using the profile owner's time zone.
           today=$(TZ=Asia/Singapore date +%F)
           year=${today%%-*}
-          commit_count=$(gh api -X GET search/commits \
-            -f "q=author:$PROFILE_LOGIN author-date:$year-01-01..$today" -F per_page=1 \
-            --jq 'if .incomplete_results then error("GitHub commit search was incomplete") else .total_count end')
+          commit_count=""
+          for delay in 0 3 10; do
+            sleep "$delay"
+            if commit_count=$(gh api -X GET search/commits \
+              -f "q=author:$PROFILE_LOGIN author-date:$year-01-01..$today" -F per_page=1 \
+              --jq 'if .incomplete_results then error("GitHub commit search was incomplete") else .total_count end'); then
+              break
+            fi
+            commit_count=""
+          done
           git pull --rebase origin main
-          cp /metrics_renders/github-metrics.svg /metrics_renders/github-metrics-right-1.svg .
+          cp /metrics_renders/github-metrics-right-1.svg .
           mv .metrics-streak.svg github-streak.svg
           python3 .github/scripts/render-languages.py
-          python3 - "$commit_count" "$year" <<'PY'
+          if [[ "$commit_count" =~ ^[0-9]+$ ]]; then
+            cp /metrics_renders/github-metrics.svg .
+            python3 - "$commit_count" "$year" <<'PY'
           import re
           import sys
           from pathlib import Path
@@ -81,6 +90,9 @@ jobs:
               raise SystemExit("Expected exactly one commit total in the Activity card")
           card.write_text(svg, encoding="utf-8")
           PY
+          else
+            echo "::warning::GitHub Search was unavailable. Keeping the last verified Activity card."
+          fi
           python3 .github/scripts/limit-streak-display.py
 
           gh extension list | grep -q 'github/gh-skyline' || gh extension install github/gh-skyline
