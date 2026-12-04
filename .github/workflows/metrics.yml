@@ -54,24 +54,27 @@ jobs:
           GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
           PROFILE_LOGIN: ${{ github.repository_owner }}
         run: |
-          # Count search-indexed commits separately from calendar contributions.
-          commit_count=$(gh api -X GET search/commits -f "q=author:$PROFILE_LOGIN" -F per_page=1 \
+          # Count this year's indexed commits using the profile owner's time zone.
+          today=$(TZ=Asia/Singapore date +%F)
+          year=${today%%-*}
+          commit_count=$(gh api -X GET search/commits \
+            -f "q=author:$PROFILE_LOGIN author-date:$year-01-01..$today" -F per_page=1 \
             --jq 'if .incomplete_results then error("GitHub commit search was incomplete") else .total_count end')
-          test "$commit_count" -gt 0
           git pull --rebase origin main
           cp /metrics_renders/github-metrics.svg /metrics_renders/github-metrics-right-1.svg .
           mv .metrics-streak.svg github-streak.svg
           python3 .github/scripts/render-languages.py
-          python3 - "$commit_count" <<'PY'
+          python3 - "$commit_count" "$year" <<'PY'
           import re
           import sys
           from pathlib import Path
 
           card = Path("github-metrics.svg")
           count = int(sys.argv[1])
+          year = int(sys.argv[2])
           svg, replacements = re.subn(
               r"(?<=>)(\s*)[\d,]+ Commits(?=\s*<)",
-              lambda match: f"{match[1]}{count:,} Commits",
+              lambda match: f"{match[1]}{count:,} Commits in {year}",
               card.read_text(encoding="utf-8"),
           )
           if replacements != 1:
