@@ -2,12 +2,12 @@
 <title id="title">Most used languages across owned repositories</title>
 <style>text{font:12px system-ui,sans-serif;fill:#24292f}.heading{font-size:16px;font-weight:600}@media(prefers-color-scheme:dark){text{fill:#f0f6fc}}</style>
 <text class="heading" x="16" y="26">Most used languages</text>
-<rect x="16.00" y="40" width="342.57" height="9" fill="#f1e05a"/>
-<rect x="358.57" y="40" width="56.39" height="9" fill="#3178c6"/>
-<rect x="414.96" y="40" width="38.71" height="9" fill="#e34c26"/>
-<rect x="453.67" y="40" width="5.11" height="9" fill="#663399"/>
-<rect x="458.78" y="40" width="2.03" height="9" fill="#DE3941"/>
-<rect x="460.81" y="40" width="1.66" height="9" fill="#3572A5"/>
+<rect x="16.00" y="40" width="342.51" height="9" fill="#f1e05a"/>
+<rect x="358.51" y="40" width="56.40" height="9" fill="#3178c6"/>
+<rect x="414.92" y="40" width="38.71" height="9" fill="#e34c26"/>
+<rect x="453.62" y="40" width="5.13" height="9" fill="#663399"/>
+<rect x="458.75" y="40" width="2.03" height="9" fill="#DE3941"/>
+<rect x="460.78" y="40" width="1.69" height="9" fill="#3572A5"/>
 <rect x="462.47" y="40" width="0.53" height="9" fill="#7355dd"/>
 <rect x="463.01" y="40" width="0.21" height="9" fill="#b07219"/>
 <rect x="463.22" y="40" width="0.78" height="9" fill="#8b949e"/>
