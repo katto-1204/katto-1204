@@ -2,23 +2,23 @@
 <title id="title">Most used languages across owned repositories</title>
 <style>text{font:12px system-ui,sans-serif;fill:#24292f}.heading{font-size:16px;font-weight:600}@media(prefers-color-scheme:dark){text{fill:#f0f6fc}}</style>
 <text class="heading" x="16" y="26">Most used languages</text>
-<rect x="16.00" y="40" width="342.51" height="9" fill="#f1e05a"/>
-<rect x="358.51" y="40" width="56.40" height="9" fill="#3178c6"/>
-<rect x="414.92" y="40" width="38.71" height="9" fill="#e34c26"/>
-<rect x="453.62" y="40" width="5.13" height="9" fill="#663399"/>
+<rect x="16.00" y="40" width="342.44" height="9" fill="#f1e05a"/>
+<rect x="358.44" y="40" width="56.41" height="9" fill="#3178c6"/>
+<rect x="414.85" y="40" width="38.69" height="9" fill="#e34c26"/>
+<rect x="453.53" y="40" width="5.22" height="9" fill="#663399"/>
 <rect x="458.75" y="40" width="2.03" height="9" fill="#DE3941"/>
 <rect x="460.78" y="40" width="1.69" height="9" fill="#3572A5"/>
 <rect x="462.47" y="40" width="0.53" height="9" fill="#7355dd"/>
 <rect x="463.01" y="40" width="0.21" height="9" fill="#b07219"/>
 <rect x="463.22" y="40" width="0.78" height="9" fill="#8b949e"/>
 <circle cx="20" cy="70" r="4" fill="#f1e05a"/>
-<text x="30" y="74">JavaScript 76.5%</text>
+<text x="30" y="74">JavaScript 76.4%</text>
 <circle cx="244" cy="70" r="4" fill="#3178c6"/>
 <text x="254" y="74">TypeScript 12.6%</text>
 <circle cx="20" cy="93" r="4" fill="#e34c26"/>
 <text x="30" y="97">HTML 8.6%</text>
 <circle cx="244" cy="93" r="4" fill="#663399"/>
-<text x="254" y="97">CSS 1.1%</text>
+<text x="254" y="97">CSS 1.2%</text>
 <circle cx="20" cy="116" r="4" fill="#DE3941"/>
 <text x="30" y="120">RouterOS Script 0.5%</text>
 <circle cx="244" cy="116" r="4" fill="#3572A5"/>
