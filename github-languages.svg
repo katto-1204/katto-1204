@@ -2,15 +2,15 @@
 <title id="title">Most used languages across owned repositories</title>
 <style>text{font:12px system-ui,sans-serif;fill:#24292f}.heading{font-size:16px;font-weight:600}@media(prefers-color-scheme:dark){text{fill:#f0f6fc}}</style>
 <text class="heading" x="16" y="26">Most used languages</text>
-<rect x="16.00" y="40" width="342.44" height="9" fill="#f1e05a"/>
-<rect x="358.44" y="40" width="56.41" height="9" fill="#3178c6"/>
-<rect x="414.85" y="40" width="38.69" height="9" fill="#e34c26"/>
-<rect x="453.53" y="40" width="5.22" height="9" fill="#663399"/>
-<rect x="458.75" y="40" width="2.03" height="9" fill="#DE3941"/>
-<rect x="460.78" y="40" width="1.69" height="9" fill="#3572A5"/>
-<rect x="462.47" y="40" width="0.53" height="9" fill="#7355dd"/>
-<rect x="463.01" y="40" width="0.21" height="9" fill="#b07219"/>
-<rect x="463.22" y="40" width="0.78" height="9" fill="#8b949e"/>
+<rect x="16.00" y="40" width="342.26" height="9" fill="#f1e05a"/>
+<rect x="358.26" y="40" width="56.38" height="9" fill="#3178c6"/>
+<rect x="414.63" y="40" width="38.67" height="9" fill="#e34c26"/>
+<rect x="453.30" y="40" width="5.22" height="9" fill="#663399"/>
+<rect x="458.52" y="40" width="2.03" height="9" fill="#DE3941"/>
+<rect x="460.54" y="40" width="1.89" height="9" fill="#3572A5"/>
+<rect x="462.44" y="40" width="0.53" height="9" fill="#7355dd"/>
+<rect x="462.97" y="40" width="0.21" height="9" fill="#b07219"/>
+<rect x="463.19" y="40" width="0.81" height="9" fill="#8b949e"/>
 <circle cx="20" cy="70" r="4" fill="#f1e05a"/>
 <text x="30" y="74">JavaScript 76.4%</text>
 <circle cx="244" cy="70" r="4" fill="#3178c6"/>
