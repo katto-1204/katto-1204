@@ -2,10 +2,10 @@
 <title id="title">Most used languages across owned repositories</title>
 <style>text{font:12px system-ui,sans-serif;fill:#24292f}.heading{font-size:16px;font-weight:600}@media(prefers-color-scheme:dark){text{fill:#f0f6fc}}</style>
 <text class="heading" x="16" y="26">Most used languages</text>
-<rect x="16.00" y="40" width="341.78" height="9" fill="#f1e05a"/>
-<rect x="357.78" y="40" width="56.74" height="9" fill="#3178c6"/>
-<rect x="414.52" y="40" width="38.71" height="9" fill="#e34c26"/>
-<rect x="453.22" y="40" width="5.32" height="9" fill="#663399"/>
+<rect x="16.00" y="40" width="341.71" height="9" fill="#f1e05a"/>
+<rect x="357.71" y="40" width="56.79" height="9" fill="#3178c6"/>
+<rect x="414.51" y="40" width="38.70" height="9" fill="#e34c26"/>
+<rect x="453.20" y="40" width="5.33" height="9" fill="#663399"/>
 <rect x="458.54" y="40" width="2.02" height="9" fill="#DE3941"/>
 <rect x="460.56" y="40" width="1.89" height="9" fill="#3572A5"/>
 <rect x="462.44" y="40" width="0.53" height="9" fill="#7355dd"/>
